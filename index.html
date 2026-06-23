@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Click the buttons to increase, decrease, or reset the counter.</h1>
+        <button onclick="increase()">Increase</button>
+        <button onclick="decrease()">Decrease</button>
+        <button onclick="reset()">Reset</button>
+        <p id="counter">0</p>
+
+        <script>
+            var count = 0;
+            
+            function increase() {
+                count++;
+                document.getElementById("counter").innerText = count;
+            }
+
+            function decrease() {
+                count--;
+                document.getElementById("counter").innerText = count;
+            }
+
+            function reset() {
+                count = 0;
+                document.getElementById("counter").innerText = count;
+            }
+        </script>
+    </body>
+</html>
